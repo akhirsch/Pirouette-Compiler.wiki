@@ -34,11 +34,4 @@
   - Each card should include a test in its description.
   - Include a sprint tag for next semester.
 
----
-
-## Notable
-- Emphasis on refining backend testing and ensuring clear estimates.
-- Focus on progressing core tests while bypassing parser testing.
-- Highlighted challenges in mentorship and the importance of soft skills.
-- Reminder to document tests clearly in cards with appropriate sprint tags.
 
