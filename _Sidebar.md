@@ -11,7 +11,7 @@
 <details>
   <summary>Meeting Notes</summary>
 
-  - [2025-03-07 Meeting](2025-03-07-Meeting)
+  - [2025/03/25 Meeting](2025-03-07-Meeting)
   - [2025-03-14 Meeting](2025-03-14-Meeting)
   - [2025-03-21 Meeting](2025-03-21-Meeting)
 
