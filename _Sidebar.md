@@ -13,6 +13,5 @@
 
   - [March 7th 2025](03-07-2025)
   - [March 14th 2025](2025-03-14-Meeting)
-  - [March 28th 2025] (March 28th 2025)
 
 </details>
