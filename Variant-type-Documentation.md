@@ -1,4 +1,4 @@
-# Variant type documentation
+# Variant type Documentation
 
 Variant types let us create custom types that can represent different kinds of values. Each variant type has a name and one or more "constructors" that define the different forms the type can take.
 
