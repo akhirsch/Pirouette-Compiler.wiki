@@ -5,7 +5,7 @@
 
   - [How to Use Bisect](How-to-Use-Bisect)
   - [Other Onboarding Doc](Other-Onboarding-Doc)
-  - [Adding Variant type to Pirouette] (Variant type Documentation)
+  - [Adding Variant type to Pirouette](Variant type Documentation)
 
 </details>
 
