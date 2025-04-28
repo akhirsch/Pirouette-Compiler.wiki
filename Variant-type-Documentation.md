@@ -84,23 +84,23 @@ constructor1 : arg1 → arg2 → … → argn → X
 
 1. Update the AST
 
-- add variant types to the AST `DONE`
-- add expression and pattern forms `DONE`
+- [x] add variant types to the AST
+- [x] add expression and pattern forms
 
 2. Update the parser and lexer
 
-- need to support new syntax for variant types `DONE`
+- [x] need to support new syntax for variant types
 
 3. Add the variant type logic to existing tools and programs
 
-- DOT `DONE`
-- JSONIFY
-- Pretty printer
+- [x] DOT
+- [ ] JSONIFY
+- [ ] Pretty printer
 
 4. Update the type checker
 
-- modify the type checker to handle variant types
-- implement constructor lookup and their arguments’ type checking
+- [ ] modify the type checker to handle variant types
+- [ ] implement constructor lookup and their arguments’ type checking
 
 5. Update the code generation
 
