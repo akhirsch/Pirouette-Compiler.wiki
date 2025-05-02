@@ -28,18 +28,17 @@ In ast_core we are only adding to local files since choreo and net would be affe
 
 ## Codegen
 	
-### emit_core.ml
+* emit_core.ml
+
+## Typing
+Currently, floats are partially implemented in the type checker.
+* typ_infer.ml
+
 
 ## Notes:
 * Functions for floats in OCaml do not always have intuitive parameter and return types. For example in this file the function efloat has a string as an input. 
 * The lexer and parser will not raise an error if you have incomplete or incorrect information for the data type.
 * While it is easy enough to find the closest related data type and based every insertion on this, ensure that you change every relevant part of the code with the new data type. Once the pattern matching has been satisfied it is much more difficult to find an error in logic afterwards.
-
-## Typing
-
-### typ_infer.ml
-Currently, floats are partially implemented in the type checker.
-
 
 ***
 
