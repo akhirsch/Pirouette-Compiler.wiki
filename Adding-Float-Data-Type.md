@@ -48,20 +48,20 @@ Similar to OCaml, there are separate operators for floats and ints in pirouette.
 
 ## Already added:
 
-Float Plus +.
-Float Minus -.
-Float Multiply *.
-Float Divide /.
+* Float Plus +.
+* Float Minus -.
+* Float Multiply *.
+* Float Divide /.
 
 ## Need to still add:
 
-Float equal =.
-Float not equal !=.
-Float greater than >.
-Float less than <.
-Float greater than or equal >=.
-Float less than or equal <=
-Float negative (tbd)
+* Float equal =.
+* Float not equal !=.
+* Float greater than >.
+* Float less than <.
+* Float greater than or equal >=.
+* Float less than or equal <=
+* Float negative **(tbd)**
 
 
 The process for adding operators for floats is the same process as adding the float data type.
