@@ -14,31 +14,31 @@ Adding the float data type allows floating point numbers to exist in Pirouette. 
 * Add float as a local type
 * Add float as a value
 
-From here, you should be able to use dune build and get a series of errors. These errors will be from incomplete pattern matching. Go to the line numbers from the errors and add floats to the pattern match.
+From here, you should be able to use dune build and get a series of errors. These errors will be from incomplete pattern matching. Go to the line numbers from the errors and add floats to the pattern match. Below are the files that we added to for creating floats.
 
-## Ast_core
-## local.ml
+## ast_core
+In ast_core we are only adding to local files since choreo and net would be affected by adding primitive data types.
+* local.ml
+* local.mli
 
-## local.mli
-
-## Ast_utils
-	
-### pprinter.ml
-
-### jsonify.ml
-
-### dot_ast.ml
+## ast_utils
+* pprint_ast.ml
+* jsonify_ast.ml
+* dot_ast.ml
 
 ## Codegen
 	
 ### emit_core.ml
 
-Functions for floats in OCaml do not always have intuitive parameter and return types. For example in this file the function efloat has a string as an input. 
+## Notes:
+* Functions for floats in OCaml do not always have intuitive parameter and return types. For example in this file the function efloat has a string as an input. 
+* The lexer and parser will not raise an error if you have incomplete or incorrect information for the data type.
+* While it is easy enough to find the closest related data type and based every insertion on this, ensure that you change every relevant part of the code with the new data type. Once the pattern matching has been satisfied it is much more difficult to find an error in logic afterwards.
 
 ## Typing
 
 ### typ_infer.ml
-Currently, floats are partially implemented in the type checker
+Currently, floats are partially implemented in the type checker.
 
 
 ***
@@ -62,10 +62,10 @@ Float greater than >.
 Float less than <.
 Float greater than or equal >=.
 Float less than or equal <=
-Float negative 
+Float negative (tbd)
 
 
-The process for adding operators for floats is the same process as adding the data type.
+The process for adding operators for floats is the same process as adding the float data type.
 
 
 
