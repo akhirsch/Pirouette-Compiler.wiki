@@ -22,6 +22,8 @@
   - [April 25th 2025](04-25-2025)
   - [September 11th 2025](09-11-2025)
   - [September 18th 2025](09-18-2025)
+  - [September 25th 2025](meeting notes 09/25)
+
 
 
 
