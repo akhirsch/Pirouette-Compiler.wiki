@@ -1,6 +1,13 @@
 [Home](Home)
 
 <details>
+  <summary>Code Reviews</summary>
+
+  - [Code Review Template](Code-Review-Template)
+  - [Review Response Template](Review-Response-Template)
+</details>
+
+<details>
   <summary>Onboarding Docs</summary>
 
   - [How to Use Bisect](How-to-Use-Bisect)
