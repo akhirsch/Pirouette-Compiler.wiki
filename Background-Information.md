@@ -2,3 +2,4 @@
 * Deadlock
 * Concurrency
 * Choreographies
+* Functional Programming
