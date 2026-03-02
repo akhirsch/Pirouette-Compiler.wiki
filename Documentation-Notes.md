@@ -107,8 +107,11 @@ And you’ll likely find this page particularly useful: https://dune.readthedocs
 
   
 ### **Important Notes:** 
-(package pirouette) - Required to make internal libraries appear in odoc 
-(public_name ...) - Makes library installable AND visible in docs 
-No package field - Library won't appear in documentation at all 
+(package pirouette) - Required to make internal libraries appear in odoc
+ 
+(public_name ...) - Makes library installable AND visible in docs
+ 
+No package field - Library won't appear in documentation at all
+ 
 All libraries in the same package appear together in the generated docs 
 
