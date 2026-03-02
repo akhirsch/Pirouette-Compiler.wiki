@@ -14,6 +14,8 @@
   - [Compiler Pipeline Diagram](Compiler-Pipeline-Diagram)
   - [Adding Variant type to Pirouette](Variant-type-Documentation)
   - [Adding Float Data Type](Adding-Float-Data-Type)
+  - [Documentation Notes]
+
 
 </details>
 
