@@ -1,6 +1,6 @@
 [Home](Home)
 <details>
-  <summary>305 Docs</summary>
+  <summary>302/303 Docs</summary>
 
   - [Research Card Template](Research-Card-Template)
 </details>
