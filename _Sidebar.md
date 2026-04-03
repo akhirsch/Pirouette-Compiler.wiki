@@ -21,6 +21,7 @@
   <summary>Onboarding Docs</summary>
 
   - [How to Use Bisect](How-to-Use-Bisect)
+  - [Best Practices](Best-Practices-when-working-on-Pirouette)
   - [Compiler Pipeline Diagram](Compiler-Pipeline-Diagram)
   - [Adding Variant type to Pirouette](Variant-type-Documentation)
   - [Adding Float Data Type](Adding-Float-Data-Type)
