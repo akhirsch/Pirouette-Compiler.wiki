@@ -2,7 +2,7 @@
 <details>
   <summary>305 Docs</summary>
 
-  - [Research Card Template]
+  - [Research Card Template](Research-Card-Template)
 </details>
 
 <details>
