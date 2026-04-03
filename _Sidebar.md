@@ -1,4 +1,9 @@
 [Home](Home)
+<details>
+  <summary>305 Docs</summary>
+
+  - [Research Card Template]
+</details>
 
 <details>
   <summary>Code Reviews</summary>
