@@ -1,5 +1,4 @@
-## **Owen Cavanaugh & Sean Gaygen**
-## **Emit Core Research & Design**
+## **Owen Cavanaugh & Sean Gaygen \nEmit Core Research & Design**
 
 # Emit Core Introduction
 Emit Core (emit_core.ml) is in the code generation part of the compiler pipeline. Emit Core takes
