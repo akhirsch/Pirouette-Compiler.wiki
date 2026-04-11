@@ -1,7 +1,9 @@
 [Home](Home)
 <details>
   <summary>Design Docs</summary>
-  - [Emit Core Type Annotations](Emit-Core-Type-Annotations)
+
+ - [Emit Core Type Annotations](Emit-Core-Type-Annotations)
+
 </details>
 
 <details>
