@@ -61,24 +61,20 @@ All libraries with public_name starting with pirc. will appear under the pirc pa
 
 ## **Commands to Build and View Documentation** 
 
-make pirc_docs
+**make pirc_docs**
 
 More on these commands:
-Build documentation: 
-dune build @doc 
-  
-View documentation: 
-open _build/default/_doc/_html/index.html 
-  
-Or on Linux: 
-xdg-open _build/default/_doc/_html/index.html 
-  
-Clean and rebuild documentation: 
-dune clean 
-dune build @doc 
-  
-View specific library documentation: 
-open _build/default/_doc/_html/pirouette/Ast_core/index.html 
+* Build documentation:
+  * dune build @doc   
+* View documentation:
+  * open _build/default/_doc/_html/index.html   
+  * Or on Linux: 
+    * xdg-open _build/default/_doc/_html/index.html   
+* Clean and rebuild documentation:
+  * dune clean 
+  * dune build @doc 
+* View specific library documentation:
+  * open _build/default/_doc/_html/pirouette/Ast_core/index.html 
   
 ### **Typical Library Dune File Structure**
 (library
