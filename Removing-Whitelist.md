@@ -45,3 +45,5 @@ I will add an ast_util which will go before collect_ffi_info which will look at 
 
 In netgen, before we do choreo_type_epp on a foreigndecl, we check if the target location is in the participant list, and if it is, we call epp_choreo_type attaching that loc_id to the choreo type, that way it will be projected into net. Otherwise, it will call epp_choreo_type as already implemented which will return Unit
 
+**When this is done, we can delete the white list and the check for the white list, and types will be projected correctly**
+
