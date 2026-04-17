@@ -1,4 +1,4 @@
-# Local FFI
+# Removing Whitelist
 
 ## Problem
 
