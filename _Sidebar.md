@@ -3,6 +3,7 @@
   <summary>Design Docs</summary>
 
  - [Emit Core Type Annotations](Emit-Core-Type-Annotations)
+ - [Local FFI](Local-FFI-Design-Doc)
 
 </details>
 
