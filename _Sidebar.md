@@ -4,6 +4,7 @@
 
  - [Emit Core Type Annotations](Emit-Core-Type-Annotations)
  - [Removing Whitelist](Removing-Whitelist)
+ - [STDLIB Testing Doc](STDLIB-Testing)
 
 </details>
 
@@ -11,6 +12,7 @@
   <summary>302/303 Docs</summary>
 
   - [Research Card Template](Research-Card-Template)
+
 </details>
 
 <details>
