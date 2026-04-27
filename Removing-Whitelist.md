@@ -36,7 +36,7 @@ Now print will be visible to participants A and B, and no one else. This will be
 
 ## Replacing Choreo and Net TForeign with participant list
 
-To the choreo ForeignDecl type, I would add an optional Local.loc_id list.
+To the choreo ForeignDecl type, I would add an optional string list, which contains the names of endpoints.
 In the parser, I would change the foreigndecl case to include that list. I’ll have to figure out how options work in a parser, and assign some default “ALL” value if no argument is given.
 
 We don’t need the list in the net ForeignDecl because after projection we’re in a local program, so they shouldn’t know about the other participants in the program
@@ -46,4 +46,11 @@ I will add an ast_util which will go before collect_ffi_info which will look at 
 In netgen, before we do choreo_type_epp on a foreigndecl, we check if the target location is in the participant list, and if it is, we call epp_choreo_type attaching that loc_id to the choreo type, that way it will be projected into net. Otherwise, it will call epp_choreo_type as already implemented which will return Unit
 
 **When this is done, we can delete the white list and the check for the white list, and types will be projected correctly**
+
+## Current Progress
+
+-There are tests for projecting types and the ast_util which validates the list
+-The ast_util is implemented and passes testing
+-The parser still needs to be updated
+-Netgen still needs to be updated
 
