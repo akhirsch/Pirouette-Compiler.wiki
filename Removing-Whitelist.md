@@ -49,8 +49,8 @@ In netgen, before we do choreo_type_epp on a foreigndecl, we check if the target
 
 ## Current Progress
 
--There are tests for projecting types and the ast_util which validates the list
--The ast_util is implemented and passes testing
--The parser still needs to be updated
+-There are tests for projecting types and the ast_util which validates the list \
+-The ast_util is implemented and passes testing \
+-The parser still needs to be updated \
 -Netgen still needs to be updated
 
