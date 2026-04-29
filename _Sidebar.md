@@ -3,6 +3,7 @@
   <summary>Design Docs</summary>
 
  - [Emit Core Type Annotations](Emit-Core-Type-Annotations)
+ - [Emit Core Design Doc](Emit-Core-Design-Doc)
  - [Removing Whitelist](Removing-Whitelist)
  - [STDLIB Testing Doc](STDLIB-Testing)
 
