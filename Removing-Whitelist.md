@@ -50,7 +50,7 @@ In netgen, before we do choreo_type_epp on a foreigndecl, we check if the target
 ## Current Progress
 
 -There are tests for projecting types and the ast_util which validates the list \
--The ast_util is implemented and passes testing \
--The parser still needs to be updated \
--Netgen still needs to be updated
+-The ast_util is implemented and passes testing, which means participant lists are being sanitized correctly and we can handle the ALL participant list and lists with invalid participants \
+-The parser still needs to be updated to handle the participant list \
+-Netgen still needs to be updated to project types
 
