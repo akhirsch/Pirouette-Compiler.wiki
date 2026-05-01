@@ -13,7 +13,7 @@ It will prompt you for a password. Enter "___"
 Once you are connected to the cluster (see above), simply type the command:
 `ssh pi@rpi_`
 and fill the underscore with a number from 0-15 (this is because there are 16 computers in the cluster).
-If you wanted to connect to node 0, you would enter 'ssh pi@rpi0'
+If you wanted to connect to node 0, you would enter `ssh pi@rpi0`
 
 # Demo Day Stuff
 
