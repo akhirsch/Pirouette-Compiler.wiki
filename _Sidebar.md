@@ -4,6 +4,7 @@
 
  - [Emit Core Type Annotation Removal](Emit-Core-Type-Annotation-Removal)
  - [Emit Core Design Doc](Emit-Core-Design-Doc)
+ - [Test design doc](Test-design-doc)
  - [Removing Whitelist](Removing-Whitelist)
  - [STDLIB Testing Doc](STDLIB-Testing)
 
