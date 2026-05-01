@@ -1,0 +1,34 @@
+# How do I ssh into the cluster?
+
+1. Turn on both switches at the desk. You should hear the cluster power up and see the lights turn on.
+2. plug the hdmi chord into your computer, either directly or with an adapter, and make sure it is connected to the root node (the top right raspberry pi).
+3. open your terminal and enter this command:
+`ssh chourante@10.42.0.42`
+It will prompt you for a password. Enter "___"
+4. You should now be connected to the cluster.
+
+# Common issues/questions
+
+## How do I ssh into individual computers in the cluster?
+Once you are connected to the cluster (see above), simply type the command:
+'ssh pi@rpi_'
+and fill the underscore with a number from 0-15 (this is because there are 16 computers in the cluster).
+If you wanted to connect to node 0, you would enter 'ssh pi@rpi0'
+
+# Demo Day Stuff
+
+## To compile a .pir program (namely, test/demo.pir):
+First, make sure you have run the commands
+'dune build @install
+dune install'
+You only need to do this once.
+Then, type the command: 
+'dune exec bin/main.exe -- test/demo.pir --msg-backend http'
+Your code should compile into some number of executables. For demo.pir, you should have 16 .exe files.
+
+## To run a program:
+1. open a new terminal window for each endpoint in your program. For demo.pir, this would require 16.
+2. in each terminal, ssh into a unique individual computer. (see above on how to do this)
+3. run exactly one executable in each window. for example, on pi@rpi1, you could run './executable_A.exe'
+4. You should now be able to sit back and watch the program run!
+
