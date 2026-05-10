@@ -12,8 +12,8 @@ It will prompt you for a password. Enter "___"
 ## How do I ssh into individual computers in the cluster?
 Once you are connected to the cluster (see above), simply type the command:
 `ssh pi@rpi_`.
-and fill the underscore with a number from 0-15 (this is because there are 16 computers in the cluster).
-If you wanted to connect to node 0, you would enter `ssh pi@rpi0`.
+and fill the underscore with a number from 1-15 (this is because there are 16 computers in the cluster).
+If you wanted to connect to node 1, you would enter `ssh pi@rpi1`. Notably, the 16th node is actually just the head node, chourante. You are already accessing this node when you first ssh into the cluster.
 
 # Demo Day Stuff
 
