@@ -1,3 +1,8 @@
+# About the cluster
+The cluster is a connected group of 16 Raspberry Pi computers. They can communicate with each other via IP addresses. Together, they form a distributed system. All computers in the cluster have a shared memory in the directory /scratch. You can access this directory by simply typing `cd /scratch` while connected to any one of the computers (see below on how to connect to the cluster). 
+
+Note that `cd scratch` will not work. You must include the '/'.
+
 # How do I ssh into the cluster?
 
 1. Turn on both switches at the desk. You should hear the cluster power up and see the lights turn on.
