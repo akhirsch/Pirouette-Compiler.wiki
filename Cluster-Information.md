@@ -22,7 +22,7 @@ Once you are connected to the cluster (see above), simply type the command:
 and fill the underscore with a number from 1-15 (this is because there are 16 computers in the cluster). There is no pi@rpi0.
 If you wanted to connect to node 1, you would enter `ssh pi@rpi1`. Notably, there is no pi@rpi0. The 0th node is actually just the head node, chourante, which you are already accessing when you first ssh into the cluster.
 
-# Demo Day Stuff
+# Compiling and Running Pirouette Programs on the Cluster
 
 ## To compile a .pir program (namely, test/demo.pir):
 First, make sure you have run the commands
