@@ -29,6 +29,6 @@ Your code should compile into some number of executables. For demo.pir, you shou
 ## To run a program:
 1. open a new terminal window for each endpoint in your program. For demo.pir, this would require 16.
 2. in each terminal, ssh into a unique individual computer. (see above on how to do this)
-3. run exactly one executable in each window. for example, on pi@rpi1, you could run `./program_A.exe`.
+3. if you want to see the output of each program, run exactly one executable in each window. for example, on pi@rpi1, you could run `./program_A.exe`. If you don't care about watching the output, you could write a bash script that SSHes into each pi and runs their corresponding program without opening a new window.
 4. You should now be able to sit back and watch the program run!
 
