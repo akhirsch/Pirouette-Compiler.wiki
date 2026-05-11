@@ -4,7 +4,7 @@
 2. Plug the hdmi chord into your computer, either directly or with an adapter, and make sure it is connected to the root node (the top right raspberry pi).
 3. Open your terminal and enter this command:
 `ssh chourante@10.42.0.42`.
-It will prompt you for a password. Enter "___"
+It will prompt you for a password. Enter [Password redacted for security reasons]
 4. You should now be connected to the cluster.
 
 # Common issues/questions
