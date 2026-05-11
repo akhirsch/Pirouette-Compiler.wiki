@@ -3,6 +3,8 @@ The cluster is a connected group of 16 Raspberry Pi computers. They can communic
 
 Note that `cd scratch` will not work. You must include the '/'.
 
+This shared memory makes it easy to download files into the cluster, either by pulling from github or by using the usb hard drive that is plugged into the main raspberry pi. Using the shared directory is also currently the quickest and easiest way to run programs on each individual computer.
+
 # How do I ssh into the cluster?
 
 1. Turn on both switches at the desk. You should hear the cluster power up and see the lights turn on.
