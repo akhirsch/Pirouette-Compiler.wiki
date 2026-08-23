@@ -9,5 +9,5 @@ The process of doing a code review for this project is as follows:
 2. The reviewer reads the code and fills out the [code review template](Code-Review-Template) and posts the result on the pull request.
 3. The reviewer and the author(s) then find a time to meet and go through the code review together.
    This is a time for both to ask questions, and for details of the code which may be hard to express in text to be discussed.
-4. The author(s) then write a [code review response](Code-Review-Response-Template) and post that on the pull request.
+4. The author(s) then write a [code review response](Review-Response-Template) and post that on the pull request.
 5. Prof. Hirsch reads the review and the response, and may suggest further action.
