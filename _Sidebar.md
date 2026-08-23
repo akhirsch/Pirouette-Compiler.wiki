@@ -32,11 +32,6 @@
 <details>
   <summary>Design Docs</summary>
 
- - [Emit Core Type Annotation Removal](Emit-Core-Type-Annotation-Removal)
- - [Emit Core Design Doc](Emit-Core-Design-Doc)
- - [Removing Whitelist](Removing-Whitelist)
- - [STDLIB Testing Doc](STDLIB-Testing)
-
 </details>
 
 <details>
