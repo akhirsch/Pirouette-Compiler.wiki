@@ -7,6 +7,7 @@
   - [Best Practices](Best-Practices-when-working-on-Pirouette)
   - [Documentation Notes](Documentation-Notes)
   - [How to Use Bisect](How-to-Use-Bisect)
+  - [Cluster Information](Cluster-Information)
 
 </details>
 
@@ -20,10 +21,9 @@
 </details>
 
 <details>
-  <summary>302/303 Templates and Information</summary>
+  <summary>Templates</summary>
 
   - [Research Card Template](Research-Card-Template)
-  - [Cluster Information](Cluster-Information)
   - [Code Review Template](Code-Review-Template)
   - [Review Response Template](Review-Response-Template)
 
