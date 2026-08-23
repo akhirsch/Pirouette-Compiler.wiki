@@ -1,4 +1,10 @@
 [Home](Home)
+
+<details>
+  <summary>Policies</summary>
+  - [Branch Policies](Branch-Policies)
+</details>
+
 <details>
   <summary>Design Docs</summary>
 
@@ -10,16 +16,10 @@
 </details>
 
 <details>
-  <summary>302/303 Docs</summary>
+  <summary>302/303 Templates and Information</summary>
 
   - [Research Card Template](Research-Card-Template)
   - [Cluster Information](Cluster-Information)
-
-</details>
-
-<details>
-  <summary>Code Reviews</summary>
-
   - [Code Review Template](Code-Review-Template)
   - [Review Response Template](Review-Response-Template)
 </details>
