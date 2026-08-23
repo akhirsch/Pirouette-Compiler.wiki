@@ -40,8 +40,8 @@
 <details>
   <summary>Meeting Notes</summary>
 
-  - [Spring 2025](2025sp.md)
-  - [Fall 2025](2025fa.md)
-  - [Spring 2026](2026sp.md)
+  - [Spring 2025](2025sp)
+  - [Fall 2025](2025fa)
+  - [Spring 2026](2026sp)
 
 </details>
