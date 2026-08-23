@@ -16,6 +16,7 @@
   <summary>Policies</summary>
 
   - [Branching Policy](Branching-Policy)
+  - [Design Documents](Design-Documents)
 
 </details>
 
