@@ -14,3 +14,4 @@ Every interface (`.mli`) file should contain ODoc comments describing for every 
 
 4. Website Documentation
 The [website](https://akhirsch.science/Pirouette-Compiler) (the `zola-site` branch) should be updated with information describing the changes you have made and why.
+This should include updating the compiler-internals section, the relevant language documentation, and the relevant language tutorial if necessary.
