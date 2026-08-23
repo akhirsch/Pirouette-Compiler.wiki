@@ -17,6 +17,7 @@
   - [Branching Policy](Branching-Policy)
   - [Design Documents](Design-Documents)
   - [Code Reviews](Code-Reviews)
+  - [Meeting Notes](Meeting-Notes-Policy)
 
 </details>
 
