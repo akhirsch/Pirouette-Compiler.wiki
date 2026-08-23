@@ -2,6 +2,7 @@
 
 <details>
   <summary>Policies</summary>
+
   - [Branching Policy](Branching-Policy)
 </details>
 
