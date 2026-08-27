@@ -41,5 +41,7 @@
   - [Spring 2025](2025sp)
   - [Fall 2025](2025fa)
   - [Spring 2026](2026sp)
+  - [Fall 2026](2026fa)
+
 
 </details>
