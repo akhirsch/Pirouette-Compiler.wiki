@@ -33,6 +33,8 @@
 <details>
   <summary>Design Docs</summary>
 
+  - [Parser Design](Parser-Design-Doc)
+
 </details>
 
 <details>
