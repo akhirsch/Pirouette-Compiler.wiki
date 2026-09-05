@@ -34,6 +34,7 @@
   <summary>Design Docs</summary>
 
   - [Parser Design](Parser-Design-Doc)
+  - [Lexer Design](Lexer-Design-Doc)
 
 </details>
 
