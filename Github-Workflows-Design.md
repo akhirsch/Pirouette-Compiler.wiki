@@ -10,9 +10,13 @@ In github, you can set up workflows on your repository. These are scripts that y
 **Bisect:**
 
 The bisect report will be generated when we run tests when we commit to dev or main. So, we need to generate the report, and then commit it to the zola-site branch. For Zola to display the page correctly, we have to rename it to a markdown file and add some formatting text at the top:
+
 +++
+
 title = "Bisect Report"
+
 weight = 1
+
 +++
 
 I do this using the bash 'cat' command.
