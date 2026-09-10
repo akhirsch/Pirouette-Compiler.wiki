@@ -22,10 +22,3 @@ After the report is generated, we can use the github action 'peaceiris/actions-g
 **Test Suite:**
 
 Currently the test suite fails because it expects no output on passing tests. We now output dots, the number of tests run, and OK if they all pass. We can just check the exit code to see if dune test was successful. $? Stores the exit code
-
-opam exec -- dune test
-if [[$? == 0]];  
-then echo "All tests were passed" 
-else echo $TEST_OUTPUT 
-        Exit 1
-fi
