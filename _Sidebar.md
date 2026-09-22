@@ -36,6 +36,7 @@
   - [Parser Design](Parser-Design-Doc)
   - [Lexer Design](Lexer-Design-Doc)
   - [Github Workflows Design](Github-Workflows-Design)
+  - [Command Line Design](Command-Line-Design)
 
 </details>
 
