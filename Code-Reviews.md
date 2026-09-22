@@ -1,4 +1,4 @@
-Code reviews are *required* for all active branches (i.e., branches in which any changes have been made since the last sprint deadline).
+Code reviews are *required* for all active branches (i.e., branches in which any changes have been made since the last sprint deadline). They also must be done before any changes will be pulled. Failure to either do a code review or respond to a code review will result in you being marked unprepared at the meeting after the sprint deadline.
 
 Code reviews are an essential part of quality control for programs, as well as an essential method for sharing information about the code.
 In a code review, a programmer who has changed or added code to the project receives feedback from another programmer, usually a peer or mentor.
