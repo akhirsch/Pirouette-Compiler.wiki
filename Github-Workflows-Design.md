@@ -1,8 +1,8 @@
 **Github Workflows and Actions**
 
-In github, you can set up workflows on your repository. These are scripts that you can set up to run when changes are made to the repository, for the purpose of automating continuous integration. Continuous integration including any task that makes our repository easier to work with. This includes checking pushed code to see if it breaks tests or formatting conventions, and building our documentation. Workflows are composed of individual scripts called actions, specified in yml files.
+In github, you can set up workflows on your repository. These are scripts that you can set up to run when changes are made to the repository, for the purpose of automating continuous integration. Continuous integration including any task that makes our repository easier to work with. This includes checking pushed code to see if it breaks tests or formatting conventions, and building our documentation.
 
-A workflow is composed of "jobs". Jobs are a collection of "steps". Steps are small bash scripts in a sandbox environment. In our workflows we use ubuntu-latest for the environment. An example of some steps are: checking that the project builds, running the test suite, running bisect.
+Workflows are composed of individual scripts called actions, specified in yml files. A workflow is composed of "jobs". Jobs are a collection of "steps". Steps are small bash scripts in a sandbox environment. In our workflows we use ubuntu-latest for the environment. An example of some steps are: checking that the project builds, running the test suite, running bisect.
 
 ```Sometimes you will see a job that looks like this:
 - name: Deploy to zola-site
