@@ -37,6 +37,7 @@
   - [Lexer Design](Lexer-Design-Doc)
   - [Github Workflows Design](Github-Workflows-Design)
   - [Command Line Design](Command-Line-Design)
+  - [Dot Design](Dot-Design)
 
 </details>
 
