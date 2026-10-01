@@ -19,3 +19,13 @@ The -p or --pretty flag is used to tell the compiler to process the input code a
 `pirouette input_program.pirc`
 
 If you don’t give the compiler an output file, it will print the result out to the console. This can be used in the pretty printing mode as well.
+
+# Implementation details
+
+We describe our usage message with "pirouette [<file> | -input <input_string>] [-o <output>] [--pretty]". This implies that for any command to include the parser, it must include either an input file or string, and optionally can take an output file along with an optional pretty printing mode. 
+
+The command line runner uses the Ocaml Arg library to parse an argument and save any strings and/or files that were given as part of the argument. It uses flags like '-i' or '--pretty' as indicators for what these input fields should be used for. Given these arguments, the runner feeds our program through the entire pipeline from beginning to end. This looks like:
+
+Input Program -> Lexer -> Parser -> AST -> Type Checking (to be implemented) -> Ocamlgen (with chosen backend) -> OCaml Program
+
+If the flags do not match their arguments, or are given in a form that is not permitted, the command line throws an error and prints out the usage message.
