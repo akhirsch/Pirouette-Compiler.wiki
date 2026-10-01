@@ -1,4 +1,4 @@
-##What is a Command Line Interface?**
+# What is a Command Line Interface?
 
 A command line interface allows one to use a piece of software (the Pirouette compiler, in this case) straight from the command line with a varied number of flags and arguments. For pirouette, a command to run the compiler might look like:
  
