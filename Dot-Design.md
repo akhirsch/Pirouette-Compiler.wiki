@@ -2,9 +2,12 @@ See[ https://github.com/akhirsch/Pirouette-Compiler/blob/ancient/lib/ast_utils/d
 
 DOT is a language which allows you to define nodes and edges in a graph and render them visually
 
-To generate dot code, we want to walk the ast and represent each node of the ast with: [label=\"Text\"]
+To generate dot code, we want to walk the ast and represent each node of the ast as a string: `node_name [label="Text"];`. As we walk the tree, we will keep concatenating these nodes together
 
-We would do this on the program type, which is a list of decls.
+We will do this on the `program` type, which is a list of decls. After walking the whole tree, we will have a list of nodes, and then we generate the full graph with: 
+
+`digraph G {[list of nodes]}`
+
 
 ### Functions:
 
