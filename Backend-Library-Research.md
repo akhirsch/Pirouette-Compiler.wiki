@@ -1,4 +1,4 @@
-### Preamble
+# Preamble
 We want to implement a backend for the Pirouette compiler. This will be the under-the-hood functionality for sends and receives between locations (Alice sends to Bob). For the purposes of our backend choice, there are three main functionalities we are concerned with:
 
 **Scheduling:** The method of concurrency/parallelism we are using. Think “what process needs to run and when?”. Different libraries will have different mechanisms for scheduling, including: 
@@ -18,7 +18,7 @@ Reccomendation: Use stdlib for a minimal working backend for the first implement
 
 Stdlib is ocaml’s standard library. Locations (Alice or Bob) are either domains or threads. It uses the Domain module for shared-memory parallelism, Threads module for concurrency, and Unix sockets for distributed parallelism. Processes are synchronized using the modules Atomic, Mutex, Condition, and Semaphore. Because this is already included with the OCaml standard library, it would be a quick and lightweight option for a backend implementation.
 
-Pros
+### Pros
 - Lightweight
 - Full coverage at a low level
 - Has been done before in the old pirouette compiler
@@ -30,7 +30,7 @@ Pros
 - Full control over channels
 - Good choice for a minimal backend implementation
 
-Cons
+### Cons
 - Domain creation is DIY
 - Receives are blocking, so threads or domains are forced to wait
 - Channel implementation is DIY, making concurrency bugs possible
