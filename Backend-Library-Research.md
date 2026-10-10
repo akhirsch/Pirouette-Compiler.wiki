@@ -49,8 +49,8 @@ Domainslib is a library built on top of Stdlib and gives it added functionality.
 - Handles channel creation with the Chan module
 
 ### Cons
-Doesn’t handle networking, so that needs to be done DIY (Marshal + unix)
-Extra dependency (each program needs domainslib installed)
+- Doesn’t handle networking, so that needs to be done DIY (Marshal + unix)
+- Extra dependency (each program needs domainslib installed)
 
 
 ## OcamlMpi (https://github.com/xavierleroy/ocamlmpi/)
