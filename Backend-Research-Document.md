@@ -14,7 +14,7 @@ Fiber/Task: a lightweight unit of execution managed by the library. Thousands of
 Reccomendation: Use stdlib for a minimal working backend for the first implementation, then use Eio for a more serious backend implementation.
 
 
-## Stdlib: ([OCaml Parallelism]([OCaml Parallelism](https://ocaml.org/manual/5.3/parallelism.html)), [OCaml API](https://ocaml.org/manual/5.3/api/index.html))
+## Stdlib: ([OCaml Parallelism](https://ocaml.org/manual/5.3/parallelism.html), [OCaml API](https://ocaml.org/manual/5.3/api/index.html))
 
 Stdlib is ocaml’s standard library. Locations (Alice or Bob) are either domains or threads. It uses the Domain module for shared-memory parallelism, Threads module for concurrency, and Unix sockets for distributed parallelism. Processes are synchronized using the modules Atomic, Mutex, Condition, and Semaphore. Because this is already included with the OCaml standard library, it would be a quick and lightweight option for a backend implementation.
 
