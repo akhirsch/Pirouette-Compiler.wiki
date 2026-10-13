@@ -137,4 +137,5 @@ Not currently understood. Seems to be some sort of extension to OCaml’s type s
 - 
 
 ## Cons
-- 
+- Appears much too complicated and involved to be worth including in pirouette right now
+- The library is still experimental, so not in a stable state to work with
