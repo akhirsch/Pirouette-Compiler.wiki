@@ -40,6 +40,7 @@
   - [Dot Design](Dot-Design)
   - [Backend Research Doc](Backend-Research-Doc)
   - [Emulated Backend & OCaml Research Doc](Emulated-Backend-and-OCaml_gen-Research-and-Design-Doc)
+  - [Cram and MDX Testing Reference Doc](Cram-and-MDX-Testing-Reference-Doc)
 
 
 </details>
