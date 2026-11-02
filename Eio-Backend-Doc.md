@@ -14,12 +14,12 @@ Often in Eio, you’ll see the OCaml function application operator ‘@@’ bein
 
 Eio_main.run will be used to run all of our programs. It functions as a sort of program wrapper for the Eio library to capture effects, exceptions, and so that Eio can choose the correct concurrency type based on your hardware.
 
-`let () =   `
-  `Eio_main.run @@ fun _ ->`
-  `let s = Eio.Stream.create 10 in`
-  `Eio.Fiber.both`
-    `(fun () -> Eio.Stream.add s 42)`
-    `(fun () -> Eio.traceln "got %d" (Eio.Stream.take s))`
+`let () =  \\ 
+ &emsp Eio_main.run @@ fun _ -> \\
+ &emsp let s = Eio.Stream.create 10 in \\
+ &emsp Eio.Fiber.both \\
+ &emsp &emsp (fun () -> Eio.Stream.add s 42) \\
+ &emsp &emsp (fun () -> Eio.traceln "got %d" (Eio.Stream.take s))`
 
 
 This example shows a simple concurrent communication between two fibers. Fibers are lightweight threads, so they don’t technically run in parallel. Domains are used for that. 
