@@ -14,6 +14,8 @@ Often in Eio, you’ll see the OCaml function application operator ‘@@’ bein
 
 Eio_main.run will be used to run all of our programs. It functions as a sort of program wrapper for the Eio library to capture effects, exceptions, and so that Eio can choose the correct concurrency type based on your hardware.
 
+### Simple send and receive example:
+
 `let () =  ` \
  &ensp; `Eio_main.run @@ fun _ -> ` \
  &ensp; `let s = Eio.Stream.create 10 in ` \
