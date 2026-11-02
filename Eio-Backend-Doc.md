@@ -34,11 +34,11 @@ Here, the number 42 is added to a stream which has a capacity of 10 items. Strea
 
 EIO offers three main ways of representing programs: Fibers, Domains, and Processes. 
 
-Eio.Fiber: Fibers are analogous to operating system level threads, where each process/task runs as a thread. There is no fixed limit to how many fibers can be used, so one could have thousands or even more “processes” running at once, but importantly they run in series, not in parallel.
+`Eio.Fiber`: Fibers are analogous to operating system level threads, where each process/task runs as a thread. There is no fixed limit to how many fibers can be used, so one could have thousands or even more “processes” running at once, but importantly they run in series, not in parallel.
 
-Eio.Domain_manager Domains are heavy weight threads. Though multiple Domains can be run on the same core, it is more fitting for our use case to use one Domain per core and represent every process as a unique domain. This will allow us to run processes in parallel and give us the multiprocessed backend that we want.
+`Eio.Domain_manager`: Domains are heavy weight threads. Though multiple Domains can be run on the same core, it is more fitting for our use case to use one Domain per core and represent every process as a unique domain. This will allow us to run processes in parallel and give us the multiprocessed backend that we want.
 
-Eio.Process Eio processes are used for running external child processes. We don't have any interest in these for the Pirouette backend.
+`Eio.Process`: Eio processes are used for running external child processes. We don't have any interest in these for the Pirouette backend.
 
 The end goal of our backend is to have true parallelism between processes. That means that one process can do its tasks the same time another process does its own. At the hardware level, that means each task will run on its own core. This is multiprocessing, and Domains will be the tool we use to achieve this. 
 
