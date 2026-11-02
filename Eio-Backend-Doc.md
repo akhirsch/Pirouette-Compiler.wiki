@@ -1,10 +1,10 @@
-#Eio Backend Design Doc
+# Eio Backend Design Doc
 
-##Current status
+## Current status
 
 The first implementation of the Eio backend will be multithreaded and will use eio fibers rather than domains, despite the fact that a multiprocessed backend with domains are our end goal. I believe that fibers will be an easier implementation and will help with understanding how to build a fully fleshed-out multiprocessed backend with domains. 
 
-##How Eio works (with fibers)
+## How Eio works (with fibers)
 
 This is a simple hello world program in OCaml using the Eio library:
 `let () = Eio_main.run (fun _env -> Eio.traceln "hello world")`
@@ -27,7 +27,7 @@ Here, the number 42 is added to a stream which has a capacity of 10 items. Strea
 
 `Eio.Fiber.both` is a function that runs two concurrent fibers and only returns once both have finished. This is a very helpful function for blocking communications between processes, like the simple send and receive above. It also has exception handling so that it fails gracefully if either fiber throws an exception.
 
-##EIO Processes (Fiber vs Domain vs Process)
+## EIO Processes (Fiber vs Domain vs Process)
 
 EIO offers three main ways of representing programs: Fibers, Domains, and Processes. 
 Eio.Fiber: Fibers are analogous to operating system level threads, where each process/task runs as a thread. There is no fixed limit to how many fibers can be used, so one could have thousands or even more “processes” running at once, but importantly they run in series, not in parallel.
@@ -38,7 +38,7 @@ Eio.Process Eio processes are used for running external child processes. We don'
 
 The end goal of our backend is to have true parallelism between processes. That means that one process can do its tasks the same time another process does its own. At the hardware level, that means each task will run on its own core. This is multiprocessing, and Domains will be the tool we use to achieve this. 
 
-##Implementation of backend functions:
+## Implementation of backend functions:
 
 
 Location_type:
