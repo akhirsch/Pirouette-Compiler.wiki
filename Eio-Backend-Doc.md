@@ -33,6 +33,7 @@ Here, the number 42 is added to a stream which has a capacity of 10 items. Strea
 ## EIO Processes (Fiber vs Domain vs Process)
 
 EIO offers three main ways of representing programs: Fibers, Domains, and Processes. 
+
 Eio.Fiber: Fibers are analogous to operating system level threads, where each process/task runs as a thread. There is no fixed limit to how many fibers can be used, so one could have thousands or even more “processes” running at once, but importantly they run in series, not in parallel.
 
 Eio.Domain_manager Domains are heavy weight threads. Though multiple Domains can be run on the same core, it is more fitting for our use case to use one Domain per core and represent every process as a unique domain. This will allow us to run processes in parallel and give us the multiprocessed backend that we want.
