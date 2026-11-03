@@ -16,7 +16,7 @@ In a type rule, represented by the double left arrow. Tells us that we are tryin
 
 ### Substitution
 
-### Rules
+## Rules
 Variable Rule
 <img width="148" height="41" alt="image" src="https://github.com/user-attachments/assets/0472bf41-952a-479c-9346-55fb59c969cc" />
 This means that given a variable x of type A, x synthesizes A
@@ -29,6 +29,38 @@ Lambda Abstraction Rule
 <img width="175" height="41" alt="image" src="https://github.com/user-attachments/assets/0f4ee109-532f-4967-9297-3b4a1db5b43f" />
 This means that if x has type A and e checks against B, then anonymous function fun x -> e checks against A->B.
 
+Universal Introduction Rule
+
+Universal Elimination Rule
+
+Type Annotation Rule
+
+### Control Flow
+Let Bindings
+<img width="146" height="34" alt="image" src="https://github.com/user-attachments/assets/66887df7-e8ed-4928-b1fa-06e8debaddb0" />
+If we have e1 which synthesizes A, variable x which has type a, and e2 which synthesizes B, then let x = e1 in e2 synthesizes B
+
+Conditional Expressions
+<img width="245" height="33" alt="image" src="https://github.com/user-attachments/assets/1c78ed38-08de-4219-b31d-9fba4c10d9de" />
+If we have e1 which checks against bool, e2 which synthesizes A, and e3 which checks against A, then 'if e1 then e2 else e3' synthesizes A, meaning e2 and e3, the branches of the conditional have to be the same. Since we synthesize e2 to be type A, we only have to check e3 against A because we know it must be A for the branch to be valid
+
+### Binary Operations
+
+Arithmetic operations
+<img width="136" height="33" alt="image" src="https://github.com/user-attachments/assets/39aad0a1-a559-4b36-a9f3-5906830c77cc" />
+Given you have e1 and e2 which both check against int (or any other number representing type), e1 operation e2 synthesizes int (or another number representing type)
+
+Boolean Operations
+<img width="145" height="34" alt="image" src="https://github.com/user-attachments/assets/9d6c7c19-7c81-48b0-8bd6-db29712bc32d" />
+If you have e1 and e2 with both check against bool, then e1 operation e2 synthesizes bool. (operation in this case would be and/or)
+
+Comparison Operations
+<img width="125" height="32" alt="image" src="https://github.com/user-attachments/assets/6d188bdd-8f5b-4314-91ee-3008afdd4029" />
+IF you have w1 and e2 which check against int (or any other number representing type), e1 operation e2 synthesizes bool. (Operation in this case would be less than, greater than, etc.).
+
+Equality Operator
+<img width="116" height="33" alt="image" src="https://github.com/user-attachments/assets/f1d11351-7431-407d-859a-258581dc846f" />
+If you have e1 which synthesizes A, and e2 which checks against A, then e1 = e2 synthesizes a bool. We check e2 because we already know the type of e1 and want to verify that they are the same
 
 
 ## Implementation Details
