@@ -63,7 +63,7 @@ If you have e1 and e2 with both check against bool, then e1 operation e2 synthes
 
 Comparison Operations
 <img width="125" height="32" alt="image" src="https://github.com/user-attachments/assets/6d188bdd-8f5b-4314-91ee-3008afdd4029" />
-IF you have w1 and e2 which check against int (or any other number representing type), e1 operation e2 synthesizes bool. (Operation in this case would be less than, greater than, etc.).
+IF you have e1 and e2 which check against int (or any other number representing type), e1 operation e2 synthesizes bool. (Operation in this case would be less than, greater than, etc.).
 
 Equality Operator
 <img width="116" height="33" alt="image" src="https://github.com/user-attachments/assets/f1d11351-7431-407d-859a-258581dc846f" />
