@@ -34,6 +34,13 @@ Universal Introduction Rule
 Universal Elimination Rule
 
 Type Annotation Rule
+<img width="135" height="40" alt="image" src="https://github.com/user-attachments/assets/77f44901-5b70-4c25-837e-38211644b7d7" />
+If we have e which checks against A, then (e:A) synthesizes A
+
+
+### Primitive Types
+
+So if we have an int, we just know its an int? In pirouette we would have floats and such, can we say that n is any number representing type?
 
 ### Control Flow
 Let Bindings
@@ -67,6 +74,18 @@ If you have e1 which synthesizes A, and e2 which checks against A, then e1 = e2 
 Mode Switch
 <img width="105" height="29" alt="image" src="https://github.com/user-attachments/assets/a6de573f-459c-4fec-a51d-22631551a14a" />
 If we have e which synthesizes A, then e checks against A. This highlights that while checking and synthesizing both tell you that an expression has a type, what direction we choose depends on the information we know. If we want e to be a specific type, we check that e is that type. If we need to know what type e is, then we infer.
+
+Existential Variables
+
+### Application Inference Rules
+
+Application with arrow types
+<img width="177" height="32" alt="image" src="https://github.com/user-attachments/assets/ae45de47-9b72-4fa7-ae2d-31ad450f14eb" />
+If we have e2 which checks against A, then A->B applied to e2 synthesizes B.
+
+Application with existential types
+<img width="237" height="36" alt="image" src="https://github.com/user-attachments/assets/ef6abfe5-0eee-4c6f-86ff-30f4717c2a95" />
+If we have existential type 'ah := 'ah1->'ah2, and e2 checks against 'ah1, then 'ah applied to e2 synthesizes 'ah2 ('ah = alpha hat)
 
 
 ## Implementation Details
