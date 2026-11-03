@@ -12,4 +12,6 @@ Type systems are composed of type rules, which define what makes the types in yo
 
 ### Checking
 
+### Substitution
+
 ## Implementation Details
