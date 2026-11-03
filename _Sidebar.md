@@ -42,6 +42,7 @@
   - [Emulated Backend & OCaml Research Doc](Emulated-Backend-and-OCaml_gen-Research-and-Design-Doc)
   - [Cram and MDX Testing Reference Doc](Cram-and-MDX-Testing-Reference-Doc)
   - [Eio Backend Doc](Eio-Backend-Doc)
+  - [Typechecking Research](Typechecking-Research)
 
 
 </details>
