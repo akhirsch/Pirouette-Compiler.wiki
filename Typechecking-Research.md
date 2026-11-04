@@ -77,6 +77,8 @@ If we have e which synthesizes A, then e checks against A. This highlights that 
 
 Existential Variables
 
+Don't really see how they're different from type variables
+
 ### Application Inference Rules
 
 Application with arrow types
