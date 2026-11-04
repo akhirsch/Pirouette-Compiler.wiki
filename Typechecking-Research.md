@@ -85,7 +85,7 @@ If we have e2 which checks against A, then A->B applied to e2 synthesizes B.
 
 Application with existential types
 <img width="237" height="36" alt="image" src="https://github.com/user-attachments/assets/ef6abfe5-0eee-4c6f-86ff-30f4717c2a95" />
-If we have existential type 'ah := 'ah1->'ah2, and e2 checks against 'ah1, then 'ah applied to e2 synthesizes 'ah2 ('ah = alpha hat)
+If we have existential type 'a^ := 'a^1->'a^2, and e2 checks against 'ah^1, then 'a^ applied to e2 synthesizes 'a^
 
 
 ## Implementation Details
