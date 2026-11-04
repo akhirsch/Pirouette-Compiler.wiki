@@ -2,7 +2,7 @@
 
 ## Current status
 
-The implementation of the Eio backend is still in progress. The first implementation of the Eio backend will be multithreaded and will use eio fibers rather than domains despite the fact that a multiprocessed backend using domains is the end goal. I believe that fibers will be an easier implementation and will help with understanding how to build a fully fleshed-out multiprocessed backend with domains. 
+The implementation of the Eio backend is still in progress, and so this design doc will continue to be updated in the future (11/3/26). The first implementation of the Eio backend will be multithreaded and will use eio fibers rather than domains despite the fact that a multiprocessed backend using domains is the end goal. I believe that fibers will be an easier implementation and will help with understanding how to build a fully fleshed-out multiprocessed backend with domains. 
 
 ## How Eio works (with fibers)
 
