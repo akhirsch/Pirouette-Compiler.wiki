@@ -21,7 +21,7 @@ Eio_main.run will be used to run all of our programs. It functions as a sort of 
  &ensp; `let s = Eio.Stream.create 10 in ` \
  &ensp; `Eio.Fiber.both` \
  &ensp; &ensp; `(fun () -> Eio.Stream.add s 42)` \
- &ensp; &ensp; `(fun () -> Eio.traceln "got %d" (Eio.Stream.take s))` \
+ &ensp; &ensp; `(fun () -> Eio.traceln "got %d" (Eio.Stream.take s))`
 
 
 This example shows a simple concurrent communication between two fibers. Fibers are lightweight threads, so they don’t technically run in parallel. Domains are used for that. 
