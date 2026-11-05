@@ -43,6 +43,7 @@
   - [Cram and MDX Testing Reference Doc](Cram-and-MDX-Testing-Reference-Doc)
   - [Eio Backend Doc](Eio-Backend-Doc)
   - [Typechecking Research](Typechecking-Research)
+  - [Variant Matching](Variant-Matching)
 
 
 </details>
