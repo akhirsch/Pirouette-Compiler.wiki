@@ -1,4 +1,5 @@
 # Eio Backend Design Doc
+Eio Documentation can be found [here](https://github.com/ocaml-multicore/eio). They have a very well written ReadME, so I highly suggest checking it out.
 
 ## Current status
 
