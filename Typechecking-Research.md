@@ -6,15 +6,11 @@ Type systems are composed of type rules, which define what makes the types in yo
 
 ## Bidirectional Type Systems
 
-### Context
-
 ### Synthesis/Inference
 In a type rule, represented by the double right arrow. Tells us that we are trying to determine or "synthesize" what the type of an expression is.
 
 ### Checking
 In a type rule, represented by the double left arrow. Tells us that we are trying to verify that an expression has a given type.
-
-### Substitution
 
 ## Rules
 Variable Rule
@@ -30,8 +26,13 @@ Lambda Abstraction Rule
 This means that if x has type A and e checks against B, then anonymous function fun x -> e checks against A->B.
 
 Universal Introduction Rule
+<img width="127" height="30" alt="image" src="https://github.com/user-attachments/assets/ed820ce9-4554-4274-aede-a6ee52d20de5" />
+If we have an expression that checks against A, then e checks against universally quantified alpha, where for any type alpha we have type A
+
 
 Universal Elimination Rule
+<img width="136" height="31" alt="image" src="https://github.com/user-attachments/assets/85314d26-6153-4002-8608-bab057629167" />
+If we have an expression e that synthesizes universally quantified alpha, then e can synthesize a type A, where alpha is replaced with type B
 
 Type Annotation Rule
 <img width="135" height="40" alt="image" src="https://github.com/user-attachments/assets/77f44901-5b70-4c25-837e-38211644b7d7" />
@@ -40,7 +41,13 @@ If we have e which checks against A, then (e:A) synthesizes A
 
 ### Primitive Types
 
-So if we have an int, we just know its an int? In pirouette we would have floats and such, can we say that n is any number representing type?
+Int literals
+<img width="133" height="29" alt="image" src="https://github.com/user-attachments/assets/b79acc15-4936-4637-893e-c0c28a33601e" />
+If we see an int like 3, we just know that it's an int
+
+Boolean literals
+<img width="137" height="45" alt="image" src="https://github.com/user-attachments/assets/6d60e14c-dd26-4875-81c9-f9e88e71e3ca" />
+If we see a boolean like true, we just know that its a boolean
 
 ### Control Flow
 Let Bindings
@@ -84,10 +91,6 @@ Don't really see how they're different from type variables
 Application with arrow types
 <img width="177" height="32" alt="image" src="https://github.com/user-attachments/assets/ae45de47-9b72-4fa7-ae2d-31ad450f14eb" />
 If we have e2 which checks against A, then A->B applied to e2 synthesizes B.
-
-Application with existential types
-<img width="237" height="36" alt="image" src="https://github.com/user-attachments/assets/ef6abfe5-0eee-4c6f-86ff-30f4717c2a95" />
-If we have existential type 'a^ := 'a^1->'a^2, and e2 checks against 'ah^1, then 'a^ applied to e2 synthesizes 'a^
 
 
 ## Implementation Details
