@@ -76,21 +76,15 @@ Equality Operator
 <img width="116" height="33" alt="image" src="https://github.com/user-attachments/assets/f1d11351-7431-407d-859a-258581dc846f" />
 If you have e1 which synthesizes A, and e2 which checks against A, then e1 = e2 synthesizes a bool. We check e2 because we already know the type of e1 and want to verify that they are the same
 
-### Bidirectional Rules
-
 Mode Switch
 <img width="105" height="29" alt="image" src="https://github.com/user-attachments/assets/a6de573f-459c-4fec-a51d-22631551a14a" />
 If we have e which synthesizes A, then e checks against A. This highlights that while checking and synthesizing both tell you that an expression has a type, what direction we choose depends on the information we know. If we want e to be a specific type, we check that e is that type. If we need to know what type e is, then we infer.
-
-Existential Variables
-
-Don't really see how they're different from type variables
-
-### Application Inference Rules
 
 Application with arrow types
 <img width="177" height="32" alt="image" src="https://github.com/user-attachments/assets/ae45de47-9b72-4fa7-ae2d-31ad450f14eb" />
 If we have e2 which checks against A, then A->B applied to e2 synthesizes B.
 
+Pattern Matching
+<img width="225" height="38" alt="image" src="https://github.com/user-attachments/assets/ca6dbd0c-85d2-4ea4-bf0b-42636d9f9889" />
+If we have expression e which synthesizes type T, each pattern checks against T and outputs delta i, ei synthesizes A and each A = Ai, then each pattern pi which synthesizes expression ei synthesizes A.
 
-## Implementation Details
