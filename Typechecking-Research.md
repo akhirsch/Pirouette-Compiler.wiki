@@ -76,6 +76,8 @@ Equality Operator
 <img width="116" height="33" alt="image" src="https://github.com/user-attachments/assets/f1d11351-7431-407d-859a-258581dc846f" />
 If you have e1 which synthesizes A, and e2 which checks against A, then e1 = e2 synthesizes a bool. We check e2 because we already know the type of e1 and want to verify that they are the same
 
+### Other Rules
+
 Mode Switch
 <img width="105" height="29" alt="image" src="https://github.com/user-attachments/assets/a6de573f-459c-4fec-a51d-22631551a14a" />
 If we have e which synthesizes A, then e checks against A. This highlights that while checking and synthesizing both tell you that an expression has a type, what direction we choose depends on the information we know. If we want e to be a specific type, we check that e is that type. If we need to know what type e is, then we infer.
