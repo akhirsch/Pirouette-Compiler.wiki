@@ -4,6 +4,8 @@ Typechecking is how a compiler verifies that a program meets the rules of its ty
 
 Type systems are composed of type rules, which define what makes the types in your program correct. For Pirouette we are implementing a bidirectional type system
 
+Sources: https://www.cl.cam.ac.uk/~nk480/bidir-survey.pdf https://sdiehl.github.io/typechecker-zoo/introduction.html
+
 ## Bidirectional Type Systems
 
 ### Synthesis/Inference
