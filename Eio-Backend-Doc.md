@@ -43,6 +43,32 @@ EIO offers three main ways of representing programs: Fibers, Domains, and Proces
 
 The end goal of our backend is to have true parallelism between processes. That means that one process can do its tasks the same time another process does its own. At the hardware level, that means each task will run on its own core. This is multiprocessing, and Domains will be the tool we use to achieve this. 
 
+## EIO Processes Final Decision
+
+We decided to use Eio.Domain_manager, with each Pirouette location represented by its own OCaml domain. This approach allows locations to execute independently and potentially in parallel, while using Eio.Stream for communication between them.
+
+Before implementing this functionality in the backend, we created two proof-of-concept tests to verify how communication between domains works.
+
+Test 1: Successful Communication (domain_test.ml)
+
+The first test creates two domains, Alice and Bob, and uses an Eio stream to communicate between them. Alice sends the integer 42 using Eio.Stream.add, and Bob receives it using Eio.Stream.take.
+
+The test successfully demonstrated that two domains can communicate through a shared stream on a single machine. It also confirmed that we could use this approach to represent communication between Pirouette locations.
+
+Test 2: Blocked Communication (domaintest2.ml)
+
+The second test was intentionally designed to demonstrate what happens when communication between domains is implemented incorrectly. Instead of sending a value using Eio.Stream.add, Alice attempts to receive a value using Eio.Stream.take. Bob also attempts to receive from the same stream.
+
+Since neither domain sends a message, both domains wait indefinitely for data that never arrives. This demonstrates the blocking behavior of Eio.Stream.take when a stream is empty.
+
+We intentionally included this test to better understand how Eio handles communication when messages are not available and to identify potential problems that could occur in the backend.
+
+Conclusion
+
+Together, these tests demonstrated both successful communication and a failure scenario involving blocked communication between domains. They helped establish that Eio streams are a suitable mechanism for communication between Pirouette locations while also highlighting the importance of correctly coordinating sending and receiving operations.
+
+Based on these results, we decided to move forward with using one domain per Pirouette location, with Eio streams handling communication between them.
+
 ## Implementation of backend functions:
 
 
