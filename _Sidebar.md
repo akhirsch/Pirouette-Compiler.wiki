@@ -44,6 +44,8 @@
   - [Eio Backend Doc](Eio-Backend-Doc)
   - [Typechecking Research](Typechecking-Research)
   - [Variant Matching](Variant-Matching)
+  - [Demo FA26](Demo-FA26)
+
 
 
 </details>
