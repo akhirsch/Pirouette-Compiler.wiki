@@ -36,6 +36,8 @@ There are different print functions for idle and done and such, but these only d
 
 Print and sleep will be implemented as primitives. Add them as expressions to the AST, then generate the functions used in ocamlgen, add everywhere in the pipeline
 
+How do we attach locations to these?
+
 `
 main: unit -> unit
 main () :=
