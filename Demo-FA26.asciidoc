@@ -103,7 +103,7 @@ M
   let waiting := print "M waiting on G..." in
   let inbox := receive string from G in
   let nap := sleep 1 in
-  let received := print "M received from G" in
+  let received := print "M received from G!" in
   #
   #
   let nap := sleep 1 in
@@ -114,23 +114,91 @@ M
   #
   #
   let fin := receive string from A in
-  let done2 := "[D] Complete!";+`
+  let done2 := "[M] Complete!";+`
 
 D
-'+
-+'
+`+main unit -> unit
+ main () :=
+  let idle := print "[D] idle" in
+  let nap := sleep 1 in
+  let waiting := print "D waiting on M..." in
+  let inbox := receive string from M in
+  let nap := sleep 1 in
+  let received := print "D received from M!" in
+  #
+  #
+  let nap := sleep 1 in
+  let sending := "D sending to J..." in
+  let sent := send inbox to J in
+  let nap := sleep 1 in
+  let done := "D send to J successful!"
+  #
+  #
+  let fin := receive string from A in
+  let done2 := "[D] Complete!";+`
 
 J
-'+
-+'
+`+main unit -> unit
+ main () :=
+  let idle := print "[J] idle" in
+  let nap := sleep 1 in
+  let waiting := print "J waiting on D..." in
+  let inbox := receive string from D in
+  let nap := sleep 1 in
+  let received := print "J received from D!" in
+  #
+  #
+  let nap := sleep 1 in
+  let sending := "J sending to B..." in
+  let sent := send inbox to B in
+  let nap := sleep 1 in
+  let done := "J send to B successful!"
+  #
+  #
+  let fin := receive string from A in
+  let done2 := "[J] Complete!";+`
 
 B
-'+
-+'
+`+main unit -> unit
+ main () :=
+  let idle := print "[B] idle" in
+  let nap := sleep 1 in
+  let waiting := print "B waiting on J..." in
+  let inbox := receive string from J in
+  let nap := sleep 1 in
+  let received := print "B received from J!" in
+  #
+  #
+  let nap := sleep 1 in
+  let sending := "B sending to O..." in
+  let sent := send inbox to O in
+  let nap := sleep 1 in
+  let done := "B send to O successful!"
+  #
+  #
+  let fin := receive string from A in
+  let done2 := "[B] Complete!";+`
 
 O
-'+
-+'
+`+main unit -> unit
+ main () :=
+  let idle := print "[O] idle" in
+  let nap := sleep 1 in
+  let waiting := print "O waiting on B..." in
+  let inbox := receive string from B in
+  let nap := sleep 1 in
+  let received := print "O received from B!" in
+  #
+  #
+  let nap := sleep 1 in
+  let sending := "O sending to F..." in
+  let sent := send inbox to F in
+  let nap := sleep 1 in
+  let done := "O send to F successful!"
+  #
+  #
+  let fin := receive string from A in
+  let done2 := "[O] Complete!";+`
 
 F
 '+
