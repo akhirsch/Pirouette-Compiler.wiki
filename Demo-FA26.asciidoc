@@ -39,7 +39,7 @@ We are writing these in NetIR which is after endpoint projection, so each proces
 
 A
 `+main unit -> unit
-main () :=
+ main () :=
   let idle := print "[A] idle" in
   let inbox := "Hello there!" in
   let start := sleep 1 in
@@ -47,30 +47,32 @@ main () :=
   send inbox to G;
   let nap := sleep 1 in
   let done := print "A send to G sucessful!";
-
+  #
+  #
   let nap := sleep 1 in
   let waiting := print "A waiting on H..." in
   let inbox := receive string from H;
   let nap := sleep 1 in
   let received := print "A received from H" in
   sleep 1;
-
-  let final := "[A] Complete! Message passed through all nodes!"+` in
-  send final to B;
-  send final to C;
-  send final to D;
-  send final to E;
-  send final to F;
-  send final to G;
-  send final to H;
-  send final to I;
-  send final to J;
-  send final to K;
-  send final to L;
-  send final to M;
-  send final to N;
-  send final to O;
-  send final to P;
+  #
+  #
+  let final := "[A] Complete! Message passed through all nodes!" in
+  send final to B in
+  send final to C in
+  send final to D in
+  send final to E in
+  send final to F in
+  send final to G in
+  send final to H in
+  send final to I in
+  send final to J in
+  send final to K in
+  send final to L in
+  send final to M in
+  send final to N in
+  send final to O in
+  send final to P;+`
 
 G
 '+
