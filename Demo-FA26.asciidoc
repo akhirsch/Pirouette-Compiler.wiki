@@ -47,13 +47,71 @@ main () :=
   send inbox to G;
   let nap := sleep 1 in
   let done := print "A send to G sucessful!";
-
   let nap := sleep 1 in
   let waiting := print "A waiting on H..." in
   receive inbox from H;
   let nap := sleep 1 in
   let received := print "A received from H" in
   sleep 1;
-
+TODO!!!!!!!!!!!!!
 then there's all of the completion messages+`
 
+G
+'+
++'
+
+M
+'+
++'
+
+D
+'+
++'
+
+J
+'+
++'
+
+B
+'+
++'
+
+O
+'+
++'
+
+F
+'+
++'
+
+K
+'+
++'
+
+C
+'+
++'
+
+P
+'+
++'
+
+I
+'+
++'
+
+N
+'+
++'
+
+E
+'+
++'
+
+L
+'+
++'
+
+H
+'+
++'
