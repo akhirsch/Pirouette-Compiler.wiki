@@ -47,14 +47,30 @@ main () :=
   send inbox to G;
   let nap := sleep 1 in
   let done := print "A send to G sucessful!";
+
   let nap := sleep 1 in
   let waiting := print "A waiting on H..." in
-  receive inbox from H;
+  let inbox := receive string from H;
   let nap := sleep 1 in
   let received := print "A received from H" in
   sleep 1;
-TODO!!!!!!!!!!!!!
-then there's all of the completion messages+`
+
+  let final := "[A] Complete! Message passed through all nodes!"+` in
+  send final to B;
+  send final to C;
+  send final to D;
+  send final to E;
+  send final to F;
+  send final to G;
+  send final to H;
+  send final to I;
+  send final to J;
+  send final to K;
+  send final to L;
+  send final to M;
+  send final to N;
+  send final to O;
+  send final to P;
 
 G
 '+
