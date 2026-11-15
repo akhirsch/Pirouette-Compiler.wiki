@@ -75,14 +75,14 @@ A
   send final to P;+`
 
 G
-'+main unit -> unit
+`+main unit -> unit
  main () :=
   let idle := print "[G] idle" in
   let waiting := print "G waiting on A..." in
   let nap := sleep 1 in
   let inbox := receive string from A in
   let nap := sleep 1 in
-  let received L= print "G received from A" in
+  let received := print "G received from A" in
   #
   #
   let nap := sleep 1 in
@@ -93,12 +93,28 @@ G
   #
   #
   let fin := receive string from A in
-  let done2 := "[G] Complete!";
-+'
+  let done2 := "[G] Complete!";+`
 
 M
-'+
-+'
+`+main unit -> unit
+ main () :=
+  let idle := print "[M] idle" in
+  let nap := sleep 1 in
+  let waiting := print "M waiting on G..." in
+  let inbox := receive string from G in
+  let nap := sleep 1 in
+  let received := print "M received from G" in
+  #
+  #
+  let nap := sleep 1 in
+  let sending := "M sending to D..." in
+  let sent := send inbox to D in
+  let nap := sleep 1 in
+  let done := "M send to D successful!"
+  #
+  #
+  let fin := receive string from A in
+  let done2 := "[D] Complete!";+`
 
 D
 '+
