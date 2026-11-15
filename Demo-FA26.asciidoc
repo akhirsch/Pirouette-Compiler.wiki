@@ -201,37 +201,190 @@ O
   let done2 := "[O] Complete!";+`
 
 F
-'+
-+'
+`+main unit -> unit
+ main () :=
+  let idle := print "[F] idle" in
+  let nap := sleep 1 in
+  let waiting := print "F waiting on O..." in
+  let inbox := receive string from O in
+  let nap := sleep 1 in
+  let received := print "F received from O!" in
+  #
+  #
+  let nap := sleep 1 in
+  let sending := "F sending to K..." in
+  let sent := send inbox to K in
+  let nap := sleep 1 in
+  let done := "F send to K successful!"
+  #
+  #
+  let fin := receive string from A in
+  let done2 := "[F] Complete!";+`
 
 K
-'+
-+'
+`+main unit -> unit
+ main () :=
+  let idle := print "[K] idle" in
+  let nap := sleep 1 in
+  let waiting := print "K waiting on F..." in
+  let inbox := receive string from F in
+  let nap := sleep 1 in
+  let received := print "K received from F!" in
+  #
+  #
+  let nap := sleep 1 in
+  let sending := "K sending to C..." in
+  let sent := send inbox to C in
+  let nap := sleep 1 in
+  let done := "K send to C successful!"
+  #
+  #
+  let fin := receive string from A in
+  let done2 := "[K] Complete!";+`
 
 C
-'+
-+'
+`+main unit -> unit
+ main () :=
+  let idle := print "[C] idle" in
+  let nap := sleep 1 in
+  let waiting := print "C waiting on K..." in
+  let inbox := receive string from K in
+  let nap := sleep 1 in
+  let received := print "C received from K!" in
+  #
+  #
+  let nap := sleep 1 in
+  let sending := "C sending to P..." in
+  let sent := send inbox to P in
+  let nap := sleep 1 in
+  let done := "C send to P successful!"
+  #
+  #
+  let fin := receive string from A in
+  let done2 := "[C] Complete!";+`
 
 P
-'+
-+'
+`+main unit -> unit
+ main () :=
+  let idle := print "[P] idle" in
+  let nap := sleep 1 in
+  let waiting := print "P waiting on C..." in
+  let inbox := receive string from C in
+  let nap := sleep 1 in
+  let received := print "P received from C!" in
+  #
+  #
+  let nap := sleep 1 in
+  let sending := "P sending to I..." in
+  let sent := send inbox to I in
+  let nap := sleep 1 in
+  let done := "P send to I successful!"
+  #
+  #
+  let fin := receive string from A in
+  let done2 := "[P] Complete!";+`
 
 I
-'+
-+'
+`+main unit -> unit
+ main () :=
+  let idle := print "[I] idle" in
+  let nap := sleep 1 in
+  let waiting := print "I waiting on P..." in
+  let inbox := receive string from P in
+  let nap := sleep 1 in
+  let received := print "I received from P!" in
+  #
+  #
+  let nap := sleep 1 in
+  let sending := "I sending to N..." in
+  let sent := send inbox to N in
+  let nap := sleep 1 in
+  let done := "I send to N successful!"
+  #
+  #
+  let fin := receive string from A in
+  let done2 := "[I] Complete!";+`
 
 N
-'+
-+'
+`+main unit -> unit
+ main () :=
+  let idle := print "[N] idle" in
+  let nap := sleep 1 in
+  let waiting := print "N waiting on I..." in
+  let inbox := receive string from N in
+  let nap := sleep 1 in
+  let received := print "N received from I!" in
+  #
+  #
+  let nap := sleep 1 in
+  let sending := "N sending to E..." in
+  let sent := send inbox to E in
+  let nap := sleep 1 in
+  let done := "N send to E successful!"
+  #
+  #
+  let fin := receive string from A in
+  let done2 := "[N] Complete!";+`
 
 E
-'+
-+'
+`+main unit -> unit
+ main () :=
+  let idle := print "[E] idle" in
+  let nap := sleep 1 in
+  let waiting := print "E waiting on N..." in
+  let inbox := receive string from N in
+  let nap := sleep 1 in
+  let received := print "E received from N!" in
+  #
+  #
+  let nap := sleep 1 in
+  let sending := "E sending to L..." in
+  let sent := send inbox to L in
+  let nap := sleep 1 in
+  let done := "E send to L successful!"
+  #
+  #
+  let fin := receive string from A in
+  let done2 := "[E] Complete!";+`
 
 L
-'+
-+'
+`+main unit -> unit
+ main () :=
+  let idle := print "[L] idle" in
+  let nap := sleep 1 in
+  let waiting := print "L waiting on E..." in
+  let inbox := receive string from E in
+  let nap := sleep 1 in
+  let received := print "L received from E!" in
+  #
+  #
+  let nap := sleep 1 in
+  let sending := "L sending to H..." in
+  let sent := send inbox to H in
+  let nap := sleep 1 in
+  let done := "L send to H successful!"
+  #
+  #
+  let fin := receive string from A in
+  let done2 := "[L] Complete!";+`
 
 H
-'+
-+'
+`+main unit -> unit
+ main () :=
+  let idle := print "[H] idle" in
+  let nap := sleep 1 in
+  let waiting := print "H waiting on L..." in
+  let inbox := receive string from L in
+  let nap := sleep 1 in
+  let received := print "H received from L!" in
+  #
+  #
+  let nap := sleep 1 in
+  let sending := "H sending to A..." in
+  let sent := send inbox to A in
+  let nap := sleep 1 in
+  let done := "H send to A successful!"
+  #
+  #
+  let fin := receive string from A in
+  let done2 := "[H] Complete!";+`
