@@ -31,33 +31,29 @@ let print_sending msg = Printf.printf "%s%s%s\n%!" blue msg reset
 let print_done msg = Printf.printf "%s%s%s\n%!" green msg reset
 let clear_console () = Printf.printf "\027[2J\027[H%!"
 
------------------------------------------------------------
 There are different print functions for idle and done and such, but these only deal with colors and we're not worried about that yet
 
 Print and sleep will be implemented as primitives. Add them as expressions to the AST, then generate the functions used in ocamlgen, add everywhere in the pipeline
 
-How do we attach locations to these?
+We are writing these in NetIR which is after endpoint projection, so each process gets its own file
 
-`
-main: unit -> unit
+A
+`+main unit -> unit
 main () :=
-   let a_idle := print "[A] idle" in
-   let b_idle := print "[B] idle" in
-   let c_idle := print "[C] idle" in
-   let d_idle := print "[D] idle" in
-   let e_idle := print "[E] idle" in
-   let f_idle := print "[F] idle" in
-   let g_idle := print "[G] idle" in
-   let h_idle := print "[H] idle" in
-   let i_idle := print "[I] idle" in
-   let j_idle := print "[J] idle" in
-   let k_idle := print "[K] idle" in
-   let l_idle := print "[L] idle" in
-   let n_idle := print "[M] idle" in
-   let m_idle := print "[N] idle" in
-   let o_idle := print "[O] idle" in
-   let p_idle := print "[P] idle" in
-`
+  let idle := print "[A] idle" in
+  let inbox := "Hello there!" in
+  let start := sleep 1 in
+  let sending := "A sending to G..." in
+  send inbox to G;
+  let nap := sleep 1 in
+  let done := print "A send to G sucessful!";
 
+  let nap := sleep 1 in
+  let waiting := print "A waiting on H..." in
+  receive inbox from H;
+  let nap := sleep 1 in
+  let received := print "A received from H" in
+  sleep 1;
 
+then there's all of the completion messages+`
 
