@@ -44,6 +44,7 @@
   - [Eio Backend Doc](Eio-Backend-Doc)
   - [Typechecking Research](Typechecking-Research)
   - [Variant Matching](Variant-Matching)
+  - [Foreign Function Interface](Foreign Function Interface)
   - [Demo FA26](Demo-FA26)
 
 
