@@ -32,7 +32,7 @@ let print_done msg = Printf.printf "%s%s%s\n%!" green msg reset
 let clear_console () = Printf.printf "\027[2J\027[H%!"
 
 There are different print functions for idle and done and such, but these only deal with colors and we're not worried about that yet
-
+---------------------------------------------------------------------------------------------
 Print and sleep will be implemented as primitives. Add them as expressions to the AST, then generate the functions used in ocamlgen, add everywhere in the pipeline
 
 type expr =
