@@ -57,6 +57,10 @@ prettify_expr e =
 | Print (_, e) -> "Print" ^ prettify_int_expr false e
 | Sleep (_, x) -> "Sleep" ^ string_of_int x
 
+ocamlgen:
+| Net.Print (_, e) -> [%expr Printf.printf "%s\n" [%e expr_gen e]]
+| Net.Sleep (_, x) -> [%expr Unix.sleep [%e eint ~loc x]]
+
 We are writing these in NetIR which is after endpoint projection, so each process gets its own file. This is what I believe the NetIR code would look like, sticking to the format of the old demo's pirouette as close as possible. The #'s are for spacing, because otherwise it would get really funky because markdown
 
 A
