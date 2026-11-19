@@ -12,7 +12,8 @@ Since the NetIR name is user defined, we will want to add "pirc_" to the start o
 
 ```let print = print_endline```
 
-The types are only declared to tell NetIR how to typecheck the function. OCaml will already know the type of the fucntion, so we do not need to generate the types.
+The types are only declared to tell NetIR how to typecheck the function. OCaml will already know the type of the function, so we do not need to generate the types.
 
 # Modules
 
+We are also exposing module based functions, such as `List.forall`. PPXLib's "evar" handles this automatically, so this needs no special consideration.
