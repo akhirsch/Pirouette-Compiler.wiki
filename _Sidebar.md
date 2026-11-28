@@ -42,6 +42,7 @@
   - [Emulated Backend & OCaml Research Doc](Emulated-Backend-and-OCaml_gen-Research-and-Design-Doc)
   - [Cram and MDX Testing Reference Doc](Cram-and-MDX-Testing-Reference-Doc)
   - [Eio Backend Doc](Eio-Backend-Doc)
+  - [Eio Backend Error Reporting Doc](Eio-Backend-Error-Reporting-and-Diagnostics)
   - [Typechecking Research](Typechecking-Research)
   - [Variant Matching](Variant-Matching)
   - [Foreign Function Interface](Foreign-Function-Interface)
