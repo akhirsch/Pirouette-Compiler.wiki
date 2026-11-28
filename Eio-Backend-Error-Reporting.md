@@ -1,4 +1,4 @@
-# Eio Backend — Error Reporting and Diagnostics
+# Eio Backend — Error Reporting 
 
 Note: This doc is a WIP, scroll to the bottom to see the status of error/warning with the status
 we are current at for handling/reporting those. 
