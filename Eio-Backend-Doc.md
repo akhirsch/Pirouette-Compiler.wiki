@@ -1,10 +1,6 @@
 # Eio Backend Design Doc
 Eio Documentation can be found on their git page [here](https://github.com/ocaml-multicore/eio). They have a very well written README, so I highly suggest checking it out.
 
-## Current status
-
-The implementation of the Eio backend is still in progress as of 11/3/26, and so this design doc will continue to be updated in the future. The first implementation of the Eio backend will be multithreaded and will use eio fibers rather than domains despite the fact that a multiprocessed backend using domains is the end goal. I believe that fibers will be an easier implementation and will help with understanding how to build a fully fleshed-out multiprocessed backend with domains. 
-
 ## How Eio works (with fibers)
 
 This is a simple hello world program in OCaml using the Eio library:
